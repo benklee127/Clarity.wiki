@@ -25,7 +25,8 @@
 
 ## Threads & replies
 * users can reply to a message, this starts a thread
-* users can search for threads across the Workspace 
+* users can search for threads across the Workspace or view threads by clicking on the thread tab of the navigation bar 
 * when a thread is selected the user is brought to the Chat/Channel that the thread was created
+* users may bookmark threads to be saved in their thread tab
 
 
