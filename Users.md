@@ -1,5 +1,6 @@
-User stories 
+# User stories 
 
+##Users(auth)
 Sign up
 * As an unregistered and unauthorized I want to be able to sign up via a form
   * When on /signup
@@ -18,3 +19,24 @@ Demo
 Update user profile/details
 * As a logged in user, clicking on my user profile option should show me an option to edit my user profile
   * Edit Profile picture
+
+##Direct messaging
+* As a registered & logged in user & member of a workspace, I should be able start a chat with another user in my DM List, a Chat is a private conversation between two users.
+  * Other users in the workspace should be shown under the Chat tab on the left side nav bar
+  * Clicking directly on the Chat menu tab should present me an option to search the workspace for a user.
+     * Selecting a user should create a Chat with the selected user and me.
+* When selecting a user that I have a pre-existing Chat with, it bring me to the existing Chat and present me with the most recent messages of our last conversation in that Chat.
+    * When in a chat, I should be presented an input field at the bottom where I can write messages to the other user.
+    * Scrolling up should load past messages of our conversation
+
+##Channel/Chatroom/Group(not sure what ill call it yet
+
+##Workspace
+* A registered user should be able to create a new workspace
+  * This will assign them the admin role for the workspace
+  
+* As admin of a workspace, I should be able to 
+
+
+
+
