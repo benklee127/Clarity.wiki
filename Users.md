@@ -20,8 +20,8 @@
 
 # Messages
 * As a registered & logged in user & member of a workspace, I should be able to create/send messages to channels in workspace that I am a part of 
-* as a logged in user I should be able to update and delete my own messages
 * As a member of a workspace I should be able to see messages to other members of the workspace and to channels in the workspace that I am a part of
+*  as a logged in user I should be able to update and delete my own messages
 
 
 # Channel/Chatrooms
