@@ -12,3 +12,4 @@
 
 ## workspace view
 ![image](https://github.com/benklee127/Clarity/assets/6230804/fae3ad2e-9de8-4e13-8e06-934d04e40039)
+![image](https://github.com/benklee127/Clarity/assets/6230804/b1e622a5-e696-4dff-aa2f-4439fecad5c8)
