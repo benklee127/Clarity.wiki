@@ -1,1 +1,1 @@
-Welcome to the Clarity wiki!
+Welcome to the Clarity wiki! (a slack clone)
