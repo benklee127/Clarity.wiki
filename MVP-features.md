@@ -1,7 +1,8 @@
-## New account creation, log in, log out and guest/demo login
-* users can sign up log in and log out
+## Users
+* users can sign up log in and log out 
 * users can log in with a demo user
-* users must log in to use features
+* users must log in/sign up to use features
+* users can edit their profile
 * logged out users are redirected to the splash page and prompted to log in
 
 ## Chats
