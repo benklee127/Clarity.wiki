@@ -6,3 +6,9 @@
 
 ## Create an account
 ![image](https://github.com/benklee127/Clarity/assets/6230804/4cd96da3-ba9d-470e-88e0-6960d63eb9b1)
+
+## Join or create a workspace
+![image](https://github.com/benklee127/Clarity/assets/6230804/5917f232-d7d7-423f-991a-ba077cdbe55e)
+
+## workspace view
+![image](https://github.com/benklee127/Clarity/assets/6230804/fae3ad2e-9de8-4e13-8e06-934d04e40039)
