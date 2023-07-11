@@ -2,9 +2,9 @@ User stories
 
 Sign up
 * As an unregistered and unauthorized I want to be able to sign up via a form
-* * When on /signup
-* * Entering an unregistered email, username and chosen password on a form should create an account and log me into that new user.
-> * If invalid data is entered I should be informed what fields/what errors I need to fix in order to successfully create an account 
+  * When on /signup
+  * Entering an unregistered email, username and chosen password on a form should create an account and log me into that new user.
+  * If invalid data is entered I should be informed what fields/what errors I need to fix in order to successfully create an account 
 
 Log in
 As an registered user, I want to be able to log into the website via a log in form
