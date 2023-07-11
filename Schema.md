@@ -1,1 +1,1 @@
-![image](https://github.com/benklee127/Clarity/assets/6230804/e6a4d13a-f563-4d38-8716-33111c49a5a7)
+![image](https://github.com/benklee127/Clarity/assets/6230804/a283671a-3438-488a-9f2a-53da985df806)
