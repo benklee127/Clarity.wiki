@@ -5,14 +5,14 @@
 * users can edit their profile
 * logged out users are redirected to the splash page and prompted to log in
 
-## Chats
+## Chats/Messages
 * users may join a workspaces
 * users can access existing chats under the chat tab of their navigation bar
 * users may start a chat with another user in their workspace via searching for users in the workspace
 * users can send and view messages between them and another user
 * users can edit and delete their own messages
 
-## Channel
+## Channel/Chatrooms
 * admins can create a channel in the workspace
 * admins edit the title, description, privacy, and members and of a channel
 * admins & members of a workspace can see the channels in the workspace
