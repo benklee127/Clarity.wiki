@@ -35,7 +35,7 @@
 
 
 
-#Workspace
+# Workspace
 * A registered user should be able to create a new workspace
   * This will assign them the admin role for the workspace
 * As admin of a workspace, I should be able to change the workspace's profile and settings
