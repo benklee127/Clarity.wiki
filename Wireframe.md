@@ -13,3 +13,6 @@
 ## workspace view
 ![image](https://github.com/benklee127/Clarity/assets/6230804/fae3ad2e-9de8-4e13-8e06-934d04e40039)
 ![image](https://github.com/benklee127/Clarity/assets/6230804/b1e622a5-e696-4dff-aa2f-4439fecad5c8)
+
+#create a channel
+![image](https://github.com/benklee127/Clarity/assets/6230804/e33e99a3-c9f9-4358-8b2d-7b33fc54202d)
